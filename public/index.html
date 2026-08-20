@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coding Journey</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Coding Journey</h1>
+      <p>Track what you learn, one entry at a time.</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Add an entry</h2>
+        <form id="entry-form">
+          <label>
+            Title
+            <input id="title" name="title" type="text" placeholder="Learned about closures" required />
+          </label>
+          <label>
+            Notes
+            <textarea id="notes" name="notes" rows="3" placeholder="What did you learn?"></textarea>
+          </label>
+          <label>
+            Tags (comma separated)
+            <input id="tags" name="tags" type="text" placeholder="javascript, functions" />
+          </label>
+          <button type="submit">Add entry</button>
+          <p id="form-error" class="error" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="list-header">
+          <h2>Your journey</h2>
+          <span id="count" class="badge">0</span>
+        </div>
+        <ul id="entries" class="entries"></ul>
+        <p id="empty" class="empty">No entries yet — add your first one!</p>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
